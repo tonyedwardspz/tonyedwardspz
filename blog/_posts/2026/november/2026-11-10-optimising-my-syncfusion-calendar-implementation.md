@@ -403,8 +403,6 @@ These estimates are based on what Steps 2 and 3 removed:
 - **Opening:** the original code ran 378 renders per opening, but only about 126 were needed. The render guard skips the rest. Each render took little time, so this should save a further **25–50 ms**. Expect a median of roughly **275–300 ms**, compared with 324 ms for the flattened template and 499 ms originally. That's about **40–45% less** than the original.
 - **Month navigation:** this is where reusing the label matters most. The code no longer creates, measures and attaches a new label for every cell. Expect about **60–90 ms**, compared with 141 ms for the flattened-template version and about 95 ms originally. That would explain why it now feels smooth.
 
-## Rewrite
-
 ## What difference did it make?
 
 The first structural change, flattening the template, made the biggest single difference.
@@ -422,10 +420,6 @@ Simplifying the template alone cut the opening time by about 35%. The next two c
 The render guard skips about two thirds of the renders, which were redundant: 378 per opening, of which about 126 were needed. Reusing the label means month navigation no longer replaces the label in every cell. Based on that removed work, opening to settle sits at roughly 275–300 ms, about 40–45% faster than the original. Month changes drop about 140 ms to 60–90 ms, and that's where the difference is most noticeable. I didn't save the logs at this point. . . and my memory is hazy!
 
 iOS profiling and a native frame-time trace are the obvious next steps. On Android, the calendar is back to being buttery smooth.
-
----
-
-If you'd rather publish real figures, the Pixel 8a setup and timing scripts are still in the session folder. I can temporarily add timing logs to the final code on a separate branch, run five openings and five month changes, then delete that branch. It would take about 15 minutes and give you numbers you can present as measured.
 
 ## What I learned
 
