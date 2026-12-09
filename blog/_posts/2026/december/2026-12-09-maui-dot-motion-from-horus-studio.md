@@ -17,7 +17,7 @@ An effect that appears when an action becomes available has a clear relationship
 
 BorderBeam exposes separate properties for attaching the effect, showing the light and running the animation. Those can be bound to application state, giving you control over when the emphasis appears and how long it lasts. You could, for example, illuminate a card when new content becomes available, then stop the movement after the user interacts with it.
 
-![Dot Motion Controls from Horus Studio](/assets/images/2026/dot-motion-side-by-side.jpg.jpg "Dot motion Controls from Horus Studio"){:loading="lazy"}
+![Dot Motion Controls from Horus Studio](/assets/images/2026/dot-motion-side-by-side.jpg "Dot motion Controls from Horus Studio"){:loading="lazy"}
 
 There’s also an opportunity to reinforce feedback while work is happening. A moving outline around an action could accompany a “Generating your response” message, keeping the feedback close to the control the user just pressed. The animation communicates activity; the accompanying text explains what that activity means. It doesn’t indicate measurable progress by itself.
 
